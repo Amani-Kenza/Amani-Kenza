@@ -10,7 +10,6 @@ I love React, TypeScript, UI/UX, and creating seamless digital experiences.
 - 💼 Working with React, Redux, shadcn, Tailwind  
 - 🌍 Based in Algeria  
 - 💜 Love design, gadgets, and learning new tech  
-- 🎯 Goal: Become a lead frontend engineer
 
 ---
 
